@@ -1,1 +1,1 @@
-difficulty=balanced
+difficulty=hard
